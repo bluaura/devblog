@@ -18,6 +18,18 @@
   },
   "posts": [
     {
+      "slug": "2026-12-14-ai-agents-duet-dots-muse",
+      "title": "2026 상시형 AI 에이전트 비교: Claude Duet, OpenAI Dots, Meta Muse와 PM·개발용 선택",
+      "date": "2026-12-14",
+      "tags": [
+        "AI",
+        "회고",
+        "Claude",
+        "에이전트"
+      ],
+      "summary": "Duet·Dots·Muse·Gemini Tasks·Grok Bot 장단점과 사용자 수(Muse 3,500만 다운로드), Team 요금제 Duet 추가요금 0원·12/17 자동 활성화, 사내 Jira+M365 환경 적합성"
+    },
+    {
       "slug": "2026-11-28-a2ui-protocol-overview",
       "title": "구글 A2UI 1.0 정리: AI가 텍스트 대신 네이티브 UI로 응답하는 프로토콜",
       "date": "2026-11-28",
