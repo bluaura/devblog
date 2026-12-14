@@ -18,6 +18,18 @@
   },
   "posts": [
     {
+      "slug": "2026-12-15-duet-separate-app-vs-superapp",
+      "title": "Claude Duet은 왜 별도 앱일까: 앱 분리(언번들링) vs 슈퍼앱 장단점",
+      "date": "2026-12-15",
+      "tags": [
+        "AI",
+        "회고",
+        "앱전략",
+        "Claude"
+      ],
+      "summary": "Duet을 Claude 앱과 분리한 공식 설명과 분석, Messenger 분리(1점 평점 84%에도 1위)·WeChat·OpenAI 통합 사례로 본 분리 vs 슈퍼앱 장단점과 판단 기준"
+    },
+    {
       "slug": "2026-12-14-ai-agents-duet-dots-muse",
       "title": "2026 상시형 AI 에이전트 비교: Claude Duet, OpenAI Dots, Meta Muse와 PM·개발용 선택",
       "date": "2026-12-14",
